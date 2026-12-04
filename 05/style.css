@@ -1,0 +1,23 @@
+/* Add CSS Styling */
+
+/*.container{
+font-size: 26px;
+color: red;
+background-color: yellow;
+
+}
+
+.text{
+font-size: default;
+color: default;
+background-color: default;
+}
+*/
+
+.container .text {
+  background-color: yellow;
+  color: #E00000;
+  font-size: 20px;
+  text-align: center;
+}
+

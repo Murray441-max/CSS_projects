@@ -1,0 +1,47 @@
+.odd-numbers {
+  color: rgb(0,0,0); 
+  font-size: 16px; 
+  font-family: Verdana, "dejaVu Sans", sans-serif;
+  background-color: rgb(255,105,180);
+
+  }
+  #no2 {
+    color: rgb(0,0,128);
+    font-size: 36px; 
+    }
+    
+.Font-Mod {
+  font-size: 24px;
+  }  
+  #no4 {
+    background-color: rgb(0, 128, 0);
+    color: gb(0, 0, 0);
+    font-size: 24px; 
+    font-style: bold;
+    }
+    
+    
+    /* 
+    exercise 3
+    */
+  
+     .ele1 {
+      text-align: center;
+      background-color: rgb(0, 0, 0);
+      color: rgb(255, 255, 255);
+      left: 20px;
+       } 
+    .ele2 {
+      text-align: center;
+      background-color: rgb(255, 255, 0);
+      color: rgb(0, 0, 0);
+      bottom: 300px; left: 240px;
+    }
+      .ele1,
+      .ele2 {
+       font-size: 28px; 
+       font-family: Helvetica, "Times New Roman", sans-serif;
+       min-width: 200px;
+       position: fixed; bottom: 300px;
+       }
+    
