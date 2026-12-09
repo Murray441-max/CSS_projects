@@ -1,1 +1,59 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
 
+    <title>Rock paper scissors</title>
+
+  </head>
+  <body>
+
+    <script>
+ 
+ let element = '';
+ let humanScore = 0;
+ let compScore = 0;
+ 
+while (humanScore <=4 && compScore <=4){
+		randomNumber = Math.floor(Math.random() * 3);
+		if (randomNumber === 1){
+		element ='rock'; 
+		}
+		else if (randomNumber === 2){
+		element ='paper';
+		}
+		else (element = 'scissors');
+		/*console.log(element);*/
+		
+			userInput = prompt('enter your choice:' + '');
+			userInput = userInput.toLowerCase();
+			
+				if (userInput === element) {console.log("draw");
+				}
+					else if (userInput === 'paper' && element === 'scissors'){
+					console.log('youloose'); compScore = compScore + 1;
+					}
+						else if (userInput === 'scissors' && element === 'rock'){
+						console.log('youloose');compScore = compScore + 1;
+						}
+							else if (userInput === 'rock' && element === 'paper'){
+							console.log('youloose');compScore = compScore + 1;
+							}
+								else if(userInput === 'quit'){
+								break;
+								}
+									else {console.log('youwin!!!');humanScore = humanScore + 1;
+									}
+		console.log('CompScore: ' + compScore + ' YourScore: ' + humanScore);
+}
+if (humanScore > compScore){
+console.log('YOU WON!!!!!!!');
+}
+else {console.log('YOU LOSE!!!!!!!');
+}
+console.log('CompScore: ' + compScore + ' YourScore: ' + humanScore);
+
+
+</script>
+  </body>
+</html>
